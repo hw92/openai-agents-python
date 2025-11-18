@@ -148,3 +148,11 @@ cython_debug/
 
 # Redis database files
 dump.rdb
+
+# Lab experiments - SQLite session databases
+lab/experiments/*.db
+lab/experiments/*.db-journal
+
+# Lab experiments - local scratch files (optional - comment out to track)
+# lab/experiments/scratch/
+# lab/experiments/temp/
